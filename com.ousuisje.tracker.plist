@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>com.ousuisje.tracker</string>
+    <key>ProgramArguments</key>
+    <array>
+        <string>/Users/yannbellot/Documents/projets/ouSuisJe/venv/bin/python3</string>
+        <string>/Users/yannbellot/Documents/projets/ouSuisJe/tracker.py</string>
+    </array>
+    <key>WorkingDirectory</key>
+    <string>/Users/yannbellot/Documents/projets/ouSuisJe</string>
+    <key>RunAtLoad</key>
+    <true/>
+    <key>KeepAlive</key>
+    <true/>
+    <key>StandardOutPath</key>
+    <string>/Users/yannbellot/.ousuisje/tracker.out.log</string>
+    <key>StandardErrorPath</key>
+    <string>/Users/yannbellot/.ousuisje/tracker.err.log</string>
+</dict>
+</plist>

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ouSuisJe</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <header>
+    <h1>ouSuisJe</h1>
+    <nav class="tabs">
+      <button data-view="day" class="tab active">Jour</button>
+      <button data-view="week" class="tab">Semaine</button>
+      <button data-view="month" class="tab">Mois</button>
+    </nav>
+  </header>
+
+  <div class="date-nav">
+    <button id="prev">&larr;</button>
+    <span id="period-label"></span>
+    <button id="next">&rarr;</button>
+    <button id="today">Aujourd'hui</button>
+  </div>
+
+  <main id="content">
+    <section id="view-day" class="view">
+      <div class="summary" id="day-summary"></div>
+      <div class="chart-box">
+        <h2>Timeline de la journee</h2>
+        <div id="day-gantt"></div>
+      </div>
+      <div class="chart-box">
+        <h2>Repartition par heure</h2>
+        <canvas id="day-timeline"></canvas>
+      </div>
+      <div class="chart-box">
+        <h2>Top applications</h2>
+        <canvas id="day-top-apps"></canvas>
+      </div>
+    </section>
+
+    <section id="view-week" class="view hidden">
+      <div class="summary" id="week-summary"></div>
+      <div class="chart-box">
+        <h2>Repartition par jour</h2>
+        <canvas id="week-chart"></canvas>
+      </div>
+      <div class="chart-box">
+        <h2>Top applications</h2>
+        <canvas id="week-top-apps"></canvas>
+      </div>
+    </section>
+
+    <section id="view-month" class="view hidden">
+      <div class="summary" id="month-summary"></div>
+      <div class="chart-box">
+        <h2>Activite du mois</h2>
+        <div id="month-heatmap"></div>
+      </div>
+      <div class="chart-box small">
+        <h2>Repartition par categorie</h2>
+        <canvas id="month-category-pie"></canvas>
+      </div>
+      <div class="chart-box">
+        <h2>Top applications</h2>
+        <canvas id="month-top-apps"></canvas>
+      </div>
+    </section>
+  </main>
+
+  <script src="{{ url_for('static', filename='chart.min.js') }}"></script>
+  <script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>

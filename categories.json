@@ -1,0 +1,23 @@
+{
+  "chrome_apps": ["Google Chrome", "Chrome", "Chromium", "Brave Browser", "Arc"],
+  "chrome_patterns": [
+    {"pattern": "supabase",        "label": "Supabase"},
+    {"pattern": "coolify",         "label": "Coolify"},
+    {"pattern": "hetzner",         "label": "Hetzner"},
+    {"pattern": "vercel",          "label": "Vercel"},
+    {"pattern": "github",          "label": "GitHub"},
+    {"pattern": "youtube",         "label": "YouTube"},
+    {"pattern": "unsaid",          "label": "Unsaid"},
+    {"pattern": "easydvf",         "label": "EasyDVF"},
+    {"pattern": "yannbellot",      "label": "yannbellot.dev"},
+    {"pattern": "leboncoin",       "label": "Leboncoin"},
+    {"pattern": "seloger",         "label": "SeLoger"},
+    {"pattern": "yahoo",           "label": "Yahoo"},
+    {"pattern": "gmail|google mail", "label": "Gmail"},
+    {"pattern": "outlook",         "label": "Outlook"},
+    {"pattern": "linkedin",        "label": "LinkedIn"},
+    {"pattern": "gemini",          "label": "Gemini"},
+    {"pattern": "claude\\.ai",     "label": "Claude"}
+  ],
+  "chrome_default": "Autre"
+}
